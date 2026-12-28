@@ -1,0 +1,1 @@
+# Cross-Cultural-Adaptation-and-Validation-of-the-Multidimensional-Jealousy-Scale
